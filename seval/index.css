@@ -1,0 +1,102 @@
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.one {
+    color: white;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    border: 5px solid white; /* Combined border rules */
+}
+
+.two {
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.p1 {
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+b {
+    color: red;
+}
+
+/* Center containers for media layout */
+.media-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+img, video {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.three {
+    color: white;
+    margin: 40px 0;
+}
+
+.large {
+    color: white;
+    font-size: 75px;
+    font-weight: bold;
+}
+
+.link-container {
+    margin: 30px 0;
+}
+
+.a1 {
+    display: inline-block;
+    border: 3px solid white;
+    font-size: 25px;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.a1:hover {
+    background-color: white;
+    color: black;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #333;
+    margin: 40px 0;
+}
+
+address {
+    color: white;
+    text-align: center;
+    font-style: normal;
+    line-height: 1.8;
+}
+
+address a {
+    color: #ff4d4d;
+    text-decoration: none;
+}
